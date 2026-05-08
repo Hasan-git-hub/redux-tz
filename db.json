@@ -1,0 +1,17 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "iPhone 15",
+      "price": 1200,
+      "category": "Electronics"
+    },
+    {
+      "id": "2",
+      "title": "MacBook Pro",
+      "price": 2500,
+      "category": "Laptops"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
